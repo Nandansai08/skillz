@@ -45,7 +45,7 @@ Criteria written before the demo, vitals read from maintenance data (not stars),
 
 5. **Design the spike to probe YOUR risks, not the tutorial's path:** timeboxed (days), a vertical slice of your actual use case, deliberately hitting: your data's shape and scale, your deployment reality, your integration seams, and one failure drill (kill its backing store; read the error messages — the quality of a tool's failures is the quality of your future 3am). A spike that ends "it all worked great" probably probed nothing.
 
-6. **Score against the step-1 criteria, decide with the score visible but not sovereign:** the weighted matrix structures the argument (`prioritization-frameworks` step 3's logic — surprises get discussed); the write-up is an ADR with drivers ranked, losers treated fairly, and the exit plan + revisit triggers as first-class consequences.
+6. **Score against the step-1 criteria, decide with the score visible but not sovereign:** the weighted matrix structures the argument (a surprising score gets discussed, not obeyed); the write-up is an ADR with drivers ranked, losers treated fairly, and the exit plan + revisit triggers as first-class consequences.
 
 7. **Adopt on a leash:** start in ONE non-critical-but-real place, success criteria AND abandon-criteria named upfront ("if operational incidents exceed N in the first quarter, we execute the exit plan"), expand on evidence. The evaluation ends when the leash comes off — abandon-criteria written now are what make a wrong call cheap instead of endless.
 
@@ -86,4 +86,3 @@ Need: workflow orchestration to replace cron-sprawl (40 jobs, growing dependenci
 
 - `architecture-decision-record` — the decision's written form.
 - `dependency-vulnerability-audit` — the security half of the vitals.
-- `prioritization-frameworks` — the scoring discipline shared.

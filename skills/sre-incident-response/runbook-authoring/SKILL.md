@@ -26,7 +26,7 @@ A runbook's reader is stressed, half-awake, and possibly from another team — e
 ## Prerequisites
 
 - The procedure actually performed at least once by someone (write from a real execution, not theory).
-- A home with search + links that on-call actually uses, linked FROM the alert (`alerting-design` step 4).
+- A home with search + links that on-call actually uses, linked FROM the alert.
 
 ## The Workflow
 
@@ -90,6 +90,5 @@ Postmortem action item: "document Redis failover" (mitigation took 25 min of imp
 
 ## Related skills
 
-- `alerting-design` — every page links to one of these.
 - `incident-triage` — the mitigate-first ordering this encodes per-service.
 - `blameless-postmortem` — the source of most runbook backlog items.

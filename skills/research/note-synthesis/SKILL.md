@@ -6,7 +6,7 @@ description: >
   building an outline that argues instead of lists. Triggers: "synthesize
   my notes", "turn these notes into a doc", "I've read everything and
   can't start writing", "organize this research", "notes to outline".
-  NOT for multi-interview user research (see user-interview-synthesis)
+  NOT for multi-interview user research
   or live capture — this starts when capture ends.
 ---
 
@@ -22,7 +22,7 @@ description: >
 - The can't-start-writing blockage.
 
 **When NOT to use:**
-- Multi-interview research — `user-interview-synthesis` (same spine, specialized).
+- Multi-interview user research — it needs its own said-versus-meant analysis first.
 - Live capture — this starts when capture ends.
 
 ## Prerequisites
@@ -41,7 +41,7 @@ description: >
 
 5. **Derive the outline from the claim-structure, shaped by the purpose:** clusters and their relations ARE the skeleton — a decision memo orders them situation → options → recommendation; a design doc problem-claims → constraints → design. The test: every section is a claim (an assertion the section will support), not a topic label — "Failover is our biggest unpracticed risk" writes itself; "Failover" invites another week of stalling.
 
-6. **Write from claims, cite from pointers, notice the gaps:** drafting against a claim-outline is transcription-plus-connective-tissue; pointers become citations (`citation-management`); sections that resist writing are diagnostic — a missing claim (go get it) or a claim you don't believe (surface THAT — it's the doc's most honest sentence trying to get out).
+6. **Write from claims, cite from pointers, notice the gaps:** drafting against a claim-outline is transcription-plus-connective-tissue; pointers become citations; sections that resist writing are diagnostic — a missing claim (go get it) or a claim you don't believe (surface THAT — it's the doc's most honest sentence trying to get out).
 
 7. **Archive the claim-base, not just the deliverable:** the document ships; the claim collection (sources, marks, parked leftovers) is the reusable asset — next quarter's adjacent question starts populated. Light structure (one greppable file per investigation) beats an elaborate system capture-discipline can't sustain.
 
@@ -80,7 +80,5 @@ Input: five weeks of migration investigation — 60 pages of notes across vendor
 
 ## Related skills
 
-- `user-interview-synthesis` — the specialized sibling for interview data.
 - `literature-review` — the matrix version for published sources.
-- `citation-management` — the pointer infrastructure underneath.
 - `research-question-framing` — the purpose that filters the claims.

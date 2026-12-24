@@ -42,7 +42,7 @@ Chase the claim to its origin — every hop in a citation chain is a mutation op
 
 6. **Corroborate INDEPENDENTLY — verify the sources don't share an origin:** two genuinely independent measurements agreeing is strong; forty articles tracing to one press release is one source in forty hats (run the chain-chase on the corroborators). Disagreement between independents isn't failure — it bounds the truth and often reveals the moderating variable.
 
-7. **Assign the trust verdict and record the trail:** solid / usable-with-caveats (stated inline where cited) / unverified ("one vendor study claims...", if used at all) / debunked. One provenance line saved with the claim ("traced to: [link]; scope: US-only; funder: X") — you'll meet this claim again, and the five-minute chase shouldn't be re-spent (`citation-management` holds the trail).
+7. **Assign the trust verdict and record the trail:** solid / usable-with-caveats (stated inline where cited) / unverified ("one vendor study claims...", if used at all) / debunked. One provenance line saved with the claim ("traced to: [link]; scope: US-only; funder: X") — you'll meet this claim again, and the five-minute chase shouldn't be re-spent.
 
 ## Common Rationalizations
 
@@ -80,6 +80,5 @@ Claim inbound for the exec deck: "poor code quality costs companies $85B annuall
 ## Related skills
 
 - `literature-review` — the many-source process this audits inside.
-- `citation-management` — where the provenance trails live.
 - `metric-definition` — the denominator instincts for step 4.
 - `natural-prose-editing` — killing the vague-attribution phrasing that smuggles weak sources.

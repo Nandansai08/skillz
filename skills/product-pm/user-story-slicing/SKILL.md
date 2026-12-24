@@ -87,5 +87,4 @@ Epic: "customers import their product catalog" (est. ~6 weeks, one scary unknown
 
 - `prd-writing` — the source of outcomes and the non-goals discipline.
 - `feature-scoping-cut` — cutting scope vs slicing it: the sibling decision.
-- `prioritization-frameworks` — ordering the resulting backlog.
 - `data-pipeline-idempotency` — the example's re-import story, grown up.

@@ -26,7 +26,7 @@ A PRD is a set of decisions with evidence attached: a problem statement free of 
 
 ## Prerequisites
 
-- Real evidence of the problem: support tickets, interviews (`user-interview-synthesis`), funnel data, sales-loss notes. A PRD without evidence is fiction with section headings.
+- Real evidence of the problem: support tickets, interviews, funnel data, sales-loss notes. A PRD without evidence is fiction with section headings.
 
 ## The Workflow
 
@@ -82,4 +82,3 @@ Request from sales: "we need invoice customization." Evidence pass turned up: 9 
 - `user-story-slicing` — decomposing the requirements for delivery.
 - `metric-definition` — the success-criteria rigor in step 3.
 - `feature-scoping-cut` — when the Must list still won't fit the timeline.
-- `user-interview-synthesis` — producing the evidence step 1 requires.

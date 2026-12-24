@@ -4,7 +4,7 @@ This repo is a library of agent skills. If you're an agent making changes here, 
 
 ## What this repo is
 
-107 skills under `skills/<category>/<skill-name>/SKILL.md`, each a workflow document following a strict anatomy (see [CONTRIBUTING.md](CONTRIBUTING.md)). The content IS the product — there is no application code, no build step. Markdown quality, anatomy compliance, and cross-link integrity are the whole game.
+99 skills under `skills/<category>/<skill-name>/SKILL.md`, each a workflow document following a strict anatomy (see [CONTRIBUTING.md](CONTRIBUTING.md)). The content IS the product — there is no application code, no build step. Markdown quality, anatomy compliance, and cross-link integrity are the whole game.
 
 ## Repo structure
 

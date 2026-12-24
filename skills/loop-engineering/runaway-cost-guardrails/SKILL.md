@@ -39,7 +39,7 @@ Every loop eventually meets a task that defeats its stop conditions — the guar
    - **Action-class counts:** caps on expensive/risky specific actions (external API calls with per-call cost, message sends, VM spawns) — the axis teams forget, and the one that turns "one run" into "4,000 emails."
    A single-axis guardrail is a three-door barn.
 
-2. **Set numbers from the distribution, not from fear or hope:** cap ≈ p95-of-legitimate-runs × 2–3 margin, per task class (a triage task and a migration task deserve different budgets — one cap for both either strangles the big task or unleashes the small one). Warning: caps set at p50 convert half your normal workload into "runaways"; the resulting alert fatigue gets the guardrails deleted within a quarter, which is worse than never having them (`alerting-design` step 7's actionability discipline applies to budget alarms verbatim).
+2. **Set numbers from the distribution, not from fear or hope:** cap ≈ p95-of-legitimate-runs × 2–3 margin, per task class (a triage task and a migration task deserve different budgets — one cap for both either strangles the big task or unleashes the small one). Warning: caps set at p50 convert half your normal workload into "runaways"; the resulting alert fatigue gets the guardrails deleted within a quarter, which is worse than never having them (a budget alarm nobody needs to act on is noise).
 
 3. **Layer the enforcement — inner layers advise, outer layers compel:**
 

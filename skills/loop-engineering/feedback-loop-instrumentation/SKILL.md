@@ -35,7 +35,7 @@ description: >
 
 5. **Sample deliberately, keep failures fully:** full-fidelity traces (complete contexts) are heavy — sample happy-path runs (e.g., 10% full-fidelity, all runs at metadata level) but keep 100% of failures, budget-exits, and escalations at full fidelity (the failures ARE the debugging corpus and the future eval cases — `eval-loop-for-agents` step 2 harvests from exactly this store). Redact secrets/PII at capture, not at read (`secrets-management`'s logging-redaction rule — traces are logs with extra ambition).
 
-6. **Wire the alerts on loop-shaped symptoms** (`alerting-design`'s lanes apply): page-worthy — cost-per-hour breach, budget-exit rate spike (the fleet is spinning), a tool's error rate cliff; ticket-worthy — p95 iteration counts creeping, repetition-rate trending up, progress-proxy degradation across versions. The pre-agent-era mistake to avoid: alerting only on service health (latency, 5xx) while the agents run "healthily" in circles — loop pathology is invisible to service-level monitors by construction.
+6. **Wire the alerts on loop-shaped symptoms**: page-worthy — cost-per-hour breach, budget-exit rate spike (the fleet is spinning), a tool's error rate cliff; ticket-worthy — p95 iteration counts creeping, repetition-rate trending up, progress-proxy degradation across versions. The pre-agent-era mistake to avoid: alerting only on service health (latency, 5xx) while the agents run "healthily" in circles — loop pathology is invisible to service-level monitors by construction.
 
 7. **Close the loop on the instrumentation itself:** every debugging session that needed a missing field adds that field (the instrumentation grows from its own gaps — `blameless-postmortem`'s detect-faster action items, agent edition); every fixed pathology's signature becomes a metric or alert (the thrash you debugged once should be a dashboard line forever); and version the trace schema so cross-time comparisons survive the system's evolution (`metric-definition` step 6's same rule — silently changed semantics poison every trend).
 
@@ -55,4 +55,3 @@ Team running a support-ticket-resolution agent, monthly cost mysteriously double
 - `agent-loop-design` — the structure that gives trace fields their names.
 - `runaway-cost-guardrails` — caps set against these distributions.
 - `eval-loop-for-agents` — harvests the failure store.
-- `alerting-design` — the lane discipline for step 6.

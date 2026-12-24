@@ -87,5 +87,4 @@ Reviewing a sync job: `except Exception: logger.info("sync failed"); return []`.
 ## Related skills
 
 - `retry-and-backoff-strategy` — tuning the retries authorized in step 6.
-- `alerting-design` — making step 5's fallback metrics page someone.
 - `api-design-rest` — the wire-format shape these errors translate into at HTTP boundaries.

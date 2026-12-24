@@ -3,7 +3,7 @@ name: using-these-skills
 description: >
   Load this at the start of any session using this library. Explains how
   these skills work (processes to follow, not docs to summarize), routes
-  task types to the right skill across all 13 categories, and states
+  task types to the right skill across all 12 categories, and states
   the repo-wide non-negotiables. Triggers: session start, "which skill
   applies", "how do I use these skills", task routing. NOT a skill for
   any specific task — it's the map to the ones that are.
@@ -63,9 +63,7 @@ What shape is the task?
 │   ├─ active incident, users down ...... incident-triage  ← FIRST, before diagnosis
 │   ├─ live diagnosis, no repro ......... production-debugging
 │   ├─ after resolution ................. blameless-postmortem
-│   ├─ pager noise / missing alerts ..... alerting-design (targets? slo-definition)
-│   ├─ operational procedures ........... runbook-authoring
-│   └─ will-we-survive-the-load ......... capacity-planning
+│   └─ operational procedures ........... runbook-authoring
 │
 ├─ SECURITY
 │   ├─ design-time "what could go wrong"  threat-modeling
@@ -109,9 +107,7 @@ What shape is the task?
 ├─ PRODUCT / PM
 │   ├─ requirements doc ................. prd-writing
 │   ├─ breaking down an epic ............ user-story-slicing
-│   ├─ ranking a backlog ................ prioritization-frameworks
-│   ├─ won't fit the timeline ........... feature-scoping-cut
-│   └─ interview notes → findings ....... user-interview-synthesis
+│   └─ won't fit the timeline ........... feature-scoping-cut
 │
 ├─ DESIGN / UX
 │   ├─ evaluating a UI .................. ui-heuristic-review
@@ -129,12 +125,7 @@ What shape is the task?
 │   ├─ can I trust this claim ........... source-credibility-check
 │   ├─ vague ask → real question ........ research-question-framing
 │   ├─ prove causation .................. experiment-design
-│   ├─ notes → document ................. note-synthesis
-│   └─ tracking sources ................. citation-management
-│
-├─ CAREER
-│   ├─ resume → posting ................. resume-tailoring
-│   └─ interview prep ................... interview-prep-technical
+│   └─ notes → document ................. note-synthesis
 │
 ├─ RUNNING A CODING AGENT (getting good work out of one)
 │   ├─ fuzzy request, no "done" yet ..... agent-task-brief
@@ -167,4 +158,4 @@ Skills load based on task match against each skill's frontmatter `description` �
 
 ## Related skills
 
-All 107 of them — this is the map.
+All 99 of them — this is the map.

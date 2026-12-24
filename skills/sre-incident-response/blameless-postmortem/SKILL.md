@@ -43,7 +43,7 @@ Incidents are tuition; the postmortem is whether you keep the learning. Blameles
 
 5. **Write action items that survive contact with the backlog.** Each one: specific, owned by a name, ticketed, deadlined, and sized honestly. Split into:
    - **Prevent recurrence** (fix the class, not the instance — validation, guardrail, removal of the trap);
-   - **Detect faster** (the alert that was missing — see `alerting-design`);
+   - **Detect faster** (the alert that was missing);
    - **Mitigate faster** (runbook, kill switch, drill).
    Three excellent items beat twelve aspirational ones; "improve testing culture" is not an action item, and neither is anything assigned to "the team."
 
@@ -87,5 +87,4 @@ Incident: 31-min checkout outage after a config push. First draft said "root cau
 ## Related skills
 
 - `incident-triage` — the timeline log written during the incident is step 1's raw material.
-- `alerting-design` — the "detect faster" action items.
 - `runbook-authoring` — the "mitigate faster" action items.

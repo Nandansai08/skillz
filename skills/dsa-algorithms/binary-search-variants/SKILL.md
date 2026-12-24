@@ -90,11 +90,10 @@ Every binary search is boundary-finding on a monotonic predicate — exact match
 
 ## Example
 
-Real task: autoscaler tuning — "smallest replica count where p99 latency ≤ 200ms under the recorded peak trace," where each `check(replicas)` is a 3-minute load-test replay (`capacity-planning`'s knee, found by search). Space: 2..128 replicas. Monotonicity argued: more replicas never raises latency for this stateless tier (shared DB pool capped separately — the caveat written down, because a pool bottleneck WOULD break monotonicity and the search). `first_true(2, 129, check)` = 7 probes instead of 127 sequential runs: 21 minutes instead of 6 hours. Answer: 44 replicas; the boundary battery's "check(lo) already true" case caught a harness bug where 2 replicas "passed" because the load generator itself was the bottleneck — fixed before the search, not after the rollout.
+Real task: autoscaler tuning — "smallest replica count where p99 latency ≤ 200ms under the recorded peak trace," where each `check(replicas)` is a 3-minute load-test replay (the capacity knee, found by search). Space: 2..128 replicas. Monotonicity argued: more replicas never raises latency for this stateless tier (shared DB pool capped separately — the caveat written down, because a pool bottleneck WOULD break monotonicity and the search). `first_true(2, 129, check)` = 7 probes instead of 127 sequential runs: 21 minutes instead of 6 hours. Answer: 44 replicas; the boundary battery's "check(lo) already true" case caught a harness bug where 2 replicas "passed" because the load generator itself was the bottleneck — fixed before the search, not after the rollout.
 
 ## Related skills
 
 - `two-pointer-sliding-window` — the other invariant-driven index dance.
 - `dynamic-programming-derivation` — "minimize the max" where search-on-answer replaces a harder DP.
 - `debugging-by-bisection` — the same halving discipline on commits and inputs.
-- `capacity-planning` — the example's home domain.

@@ -87,4 +87,3 @@ Feature: payout reconciliation (from the `prd-writing` example), specced at 9 we
 
 - `prd-writing` — the kernel's source of truth.
 - `user-story-slicing` — sequencing what survives the cut.
-- `prioritization-frameworks` — where the deferred list re-competes.

@@ -43,7 +43,7 @@ Production mysteries yield to method: anchor on what changed, characterize the f
 
 6. **Escalate observation tools carefully, in increasing invasiveness:** targeted log-level increase on ONE instance → heap/goroutine/thread dump on one instance out of the LB → CPU/memory profiler → tcpdump/eBPF as last resort. One instance, time-boxed, announced — profilers and debug logging have themselves caused outages. And capture the dump BEFORE any restart: restarting the sick instance relieves the symptom and cremates the evidence.
 
-7. **Confirm the mechanism end-to-end before closing.** The cause must explain the shape from step 2 (why that AZ? why only new pods?), the timing from step 1, and the recovery. A fix that works for unexplained reasons is a coincidence with good PR. Then feed it back: the regression test (`regression-test-from-bug`), the missing alert (`alerting-design`), the runbook entry.
+7. **Confirm the mechanism end-to-end before closing.** The cause must explain the shape from step 2 (why that AZ? why only new pods?), the timing from step 1, and the recovery. A fix that works for unexplained reasons is a coincidence with good PR. Then feed it back: the regression test (`regression-test-from-bug`), the missing alert, the runbook entry.
 
 ## Common Rationalizations
 
@@ -83,4 +83,3 @@ Symptom: p99 on /search 8× since ~03:00, p50 flat. Step 1: no deploys; but a ni
 - `incident-triage` — the wrapper when this is happening during an outage.
 - `feedback-loop-instrumentation` — making systems this debuggable before you need it.
 - `debugging-by-bisection` — when there IS a repro, bisect instead.
-- `alerting-design` — turning step 7's findings into earlier detection.

@@ -79,5 +79,4 @@ Ask: "define activation for the PLG funnel." Decision it drives: onboarding-flow
 ## Related skills
 
 - `ab-test-analysis` — experimenting on metrics defined this way.
-- `slo-definition` — the same discipline for reliability metrics.
 - `cohort-retention-analysis` — the guardrail metric's usual home.

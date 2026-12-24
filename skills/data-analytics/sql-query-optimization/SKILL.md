@@ -83,5 +83,4 @@ Dashboard query timing out at 30s: latest status per device for one customer, `S
 ## Related skills
 
 - `spark-etl-debugging` — the distributed-engine sibling of this skill.
-- `capacity-planning` — when the query is fine and the system is the constraint.
 - `exploratory-data-analysis` — grain problems masquerading as performance problems.

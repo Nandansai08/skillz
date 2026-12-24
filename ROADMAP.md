@@ -16,7 +16,6 @@ Direction, not dates (problems over promises).
 ## Later / open questions
 
 - **Category expansion** — marketing was cut from v1 (weakest fit for agent workflows); add back if demand shows up in issues. Same bar for any new category: ≥6 genuinely process-shaped skills.
-- **Should the last two career-productivity skills stay?** finance-ops and most of career-productivity were removed in December 2026: practitioner workflows, not agent work. `resume-tailoring` and `interview-prep-technical` remain for now.
 - **Translations** — only with maintainers who can hold quality per language.
 
 Propose changes via issues; this file updates when direction actually changes.
