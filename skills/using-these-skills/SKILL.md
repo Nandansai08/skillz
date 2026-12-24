@@ -3,7 +3,7 @@ name: using-these-skills
 description: >
   Load this at the start of any session using this library. Explains how
   these skills work (processes to follow, not docs to summarize), routes
-  task types to the right skill across all 14 categories, and states
+  task types to the right skill across all 13 categories, and states
   the repo-wide non-negotiables. Triggers: session start, "which skill
   applies", "how do I use these skills", task routing. NOT a skill for
   any specific task — it's the map to the ones that are.
@@ -65,8 +65,7 @@ What shape is the task?
 │   ├─ after resolution ................. blameless-postmortem
 │   ├─ pager noise / missing alerts ..... alerting-design (targets? slo-definition)
 │   ├─ operational procedures ........... runbook-authoring
-│   ├─ will-we-survive-the-load ......... capacity-planning
-│   └─ rotation change .................. on-call-handoff
+│   └─ will-we-survive-the-load ......... capacity-planning
 │
 ├─ SECURITY
 │   ├─ design-time "what could go wrong"  threat-modeling
@@ -104,7 +103,6 @@ What shape is the task?
 │   ├─ recording a decision ............. architecture-decision-record
 │   ├─ blog post / engineering article .. technical-blog-post
 │   ├─ changelog vs announcement ........ changelog-writing / release-notes
-│   ├─ new-hire docs .................... onboarding-doc-design
 │   ├─ organizing a docs site ........... docs-information-architecture
 │   └─ stiff/AI-sounding prose .......... natural-prose-editing
 │
@@ -112,11 +110,8 @@ What shape is the task?
 │   ├─ requirements doc ................. prd-writing
 │   ├─ breaking down an epic ............ user-story-slicing
 │   ├─ ranking a backlog ................ prioritization-frameworks
-│   ├─ roadmap outward .................. roadmap-communication
-│   ├─ recurring status ................. stakeholder-update
 │   ├─ won't fit the timeline ........... feature-scoping-cut
-│   ├─ interview notes → findings ....... user-interview-synthesis
-│   └─ competitor teardown .............. competitive-analysis
+│   └─ interview notes → findings ....... user-interview-synthesis
 │
 ├─ DESIGN / UX
 │   ├─ evaluating a UI .................. ui-heuristic-review
@@ -131,31 +126,25 @@ What shape is the task?
 ├─ RESEARCH
 │   ├─ what's known on a topic .......... literature-review
 │   ├─ adopt a tool/library ............. technology-evaluation
-│   ├─ questionnaire design ............. survey-design
 │   ├─ can I trust this claim ........... source-credibility-check
 │   ├─ vague ask → real question ........ research-question-framing
 │   ├─ prove causation .................. experiment-design
 │   ├─ notes → document ................. note-synthesis
 │   └─ tracking sources ................. citation-management
 │
-├─ FINANCE / OPS
-│   ├─ actual vs plan ................... budget-variance-analysis
-│   ├─ CAC/LTV/payback .................. unit-economics-model
-│   ├─ approval workflows ............... invoice-expense-workflow
-│   ├─ auditing a spreadsheet model ..... financial-model-review
-│   ├─ what to charge ................... pricing-analysis
-│   ├─ runway / 13-week cash ............ cash-flow-forecast
-│   ├─ vendor selection/renewal ......... vendor-evaluation
-│   └─ leadership metrics pack .......... kpi-reporting-pack
-│
-├─ CAREER / PRODUCTIVITY
+├─ CAREER
 │   ├─ resume → posting ................. resume-tailoring
-│   ├─ interview prep ................... interview-prep-technical
-│   ├─ offer/raise negotiation .......... salary-negotiation
-│   ├─ personal task system ............. weekly-review
-│   ├─ meeting capture .................. meeting-notes-actions
-│   ├─ focus time ....................... deep-work-scheduling
-│   └─ promotion case ................... promotion-packet
+│   └─ interview prep ................... interview-prep-technical
+│
+├─ RUNNING A CODING AGENT (getting good work out of one)
+│   ├─ fuzzy request, no "done" yet ..... agent-task-brief
+│   ├─ plan first, or just edit? ........ plan-gate
+│   ├─ about to say "done" .............. evidence-before-done
+│   ├─ independent check before merge ... fresh-context-review
+│   ├─ several agents at once ........... parallel-agent-split
+│   ├─ this session is going in circles . stuck-session-recovery
+│   ├─ stopping now, continuing later ... session-handoff
+│   └─ same correction made twice ....... correction-to-rule
 │
 └─ AGENT LOOPS (building/debugging agentic systems)
     ├─ structuring the loop ............. agent-loop-design
@@ -178,4 +167,4 @@ Skills load based on task match against each skill's frontmatter `description` �
 
 ## Related skills
 
-All 117 of them — this is the map.
+All 107 of them — this is the map.

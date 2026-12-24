@@ -5,7 +5,7 @@ Production-grade skills for AI agents — across the whole software lifecycle an
 Skills encode the workflows, quality gates, and best practices that senior practitioners use — engineers, SREs, analysts, PMs, designers, researchers. These are packaged so AI agents follow them consistently: process over prose, workflows over reference, steps with exit criteria over essays without them.
 
 <p align="center">
-  <img src="assets/hero.svg" alt="Skillz — 117 production-grade skills for AI agents across 14 disciplines" width="100%">
+  <img src="assets/hero.svg" alt="Skillz — 107 production-grade skills for AI agents across 13 disciplines" width="100%">
 </p>
 
 ```
@@ -18,11 +18,11 @@ Skills encode the workflows, quality gates, and best practices that senior pract
  research                       design-ux       dsa-algos       writing-docs                   response
 ```
 
-…plus four categories beyond the lifecycle: **data-analytics**, **finance-ops**, **career-productivity**, and **loop-engineering** — this repo's distinctive category: skills for designing and debugging the iterative loops agentic systems themselves run inside.
+…plus three categories beyond the lifecycle: **data-analytics**, **career-productivity**, and **loop-engineering** — this repo's distinctive category: skills for running a coding agent well, and for designing and debugging the loops agentic systems run inside.
 
 ## Entry Points
 
-Nine skills that map to the lifecycle. Each one's Related-skills section chains into the rest of its phase.
+Ten skills that map to the lifecycle. Each one's Related-skills section chains into the rest of its phase.
 
 | What you're doing | Start with | Key principle |
 |---|---|---|
@@ -34,6 +34,7 @@ Nine skills that map to the lifecycle. Each one's Related-skills section chains 
 | Secure it | [secure-code-review](skills/security/secure-code-review/SKILL.md) | Fix the class, not the instance |
 | Ship to production | [deployment-rollback-plan](skills/devops-cicd/deployment-rollback-plan/SKILL.md) | Every deploy undoable |
 | Run it | [incident-triage](skills/sre-incident-response/incident-triage/SKILL.md) | Mitigate before diagnosing |
+| Run a coding agent on it | [agent-task-brief](skills/loop-engineering/agent-task-brief/SKILL.md) | No build without a checkable "done" |
 | Keep the agent honest | [using-these-skills](skills/using-these-skills/SKILL.md) | Never skip Verification |
 
 Skills also activate automatically based on what you're doing — a flaky test triggers `flaky-test-diagnosis`, a leaked credential triggers `secrets-incident-response`, an A/B readout triggers `ab-test-analysis`, and so on. Each skill's frontmatter `description` carries positive triggers AND explicit "NOT for" exclusions, so the right skill loads and the almost-right one doesn't.
@@ -56,15 +57,15 @@ cp -r skillz/skills/using-these-skills ~/.claude/skills/
 
 ⚠️ **The common snag:** Claude Code discovers skills at `.claude/skills/<skill-name>/SKILL.md`, but this repo nests them under categories. Copying a *category* folder puts SKILL.md one level too deep and it won't be discovered — copy skill folders themselves, or use the `find` one-liner above. Details in [docs/install-claude-code.md](docs/install-claude-code.md).
 
-## All 117 Skills
+## All 107 Skills
 
-117 skills total — 116 practitioner skills plus the `using-these-skills` meta-skill. Each is a structured workflow with steps, verification gates, and anti-rationalization tables. Reference any skill directly, or load the meta-skill and let the router dispatch.
+107 skills total — 106 practitioner skills plus the `using-these-skills` meta-skill. Each is a structured workflow with steps, verification gates, and anti-rationalization tables. Reference any skill directly, or load the meta-skill and let the router dispatch.
 
 ### Meta — Discover which skill applies
 
 | Skill | What It Does | Use When |
 |---|---|---|
-| [using-these-skills](skills/using-these-skills/SKILL.md) | Maps incoming work to the right skill across all 14 categories; defines shared operating rules (surface assumptions, ask don't guess, never skip Verification) | Starting a session or deciding which skill applies |
+| [using-these-skills](skills/using-these-skills/SKILL.md) | Maps incoming work to the right skill across all 13 categories; defines shared operating rules (surface assumptions, ask don't guess, never skip Verification) | Starting a session or deciding which skill applies |
 
 ### Software Engineering — Write and change code
 
@@ -118,7 +119,6 @@ cp -r skillz/skills/using-these-skills ~/.claude/skills/
 | [slo-definition](skills/sre-incident-response/slo-definition/SKILL.md) | Journey SLIs measured at the user's side, targets from baselines, budgets with pre-agreed policy | Setting reliability targets |
 | [runbook-authoring](skills/sre-incident-response/runbook-authoring/SKILL.md) | Verify→Mitigate→Diagnose→Escalate docs a 3am responder from another team can execute | An alert has no runbook |
 | [capacity-planning](skills/sre-incident-response/capacity-planning/SKILL.md) | Find the chain's real constraint, load-test to the knee, headroom by reaction time, trigger-based plans | Traffic events or growth walls ahead |
-| [on-call-handoff](skills/sre-incident-response/on-call-handoff/SKILL.md) | Fixed-template notes, explicit transfer/park states, access checks, trend reading across weeks | Rotation changes |
 
 ### Security — Make attacks expensive
 
@@ -169,7 +169,6 @@ cp -r skillz/skills/using-these-skills ~/.claude/skills/
 | [architecture-decision-record](skills/writing-docs/architecture-decision-record/SKILL.md) | Unfoldable context, fair options, both-direction consequences, ranked drivers, supersede never edit | Recording a significant decision |
 | [technical-blog-post](skills/writing-docs/technical-blog-post/SKILL.md) | Disputable takeaway first, honest dead ends, evidence with axes, one named reader | Turning work into an article |
 | [changelog-writing](skills/writing-docs/changelog-writing/SKILL.md) | Reader-impact entries, loud breaking changes with migrations, curated not dumped | Preparing a release's changelog |
-| [onboarding-doc-design](skills/writing-docs/onboarding-doc-design/SKILL.md) | Timeline-structured day-1/week-1/month-1 with the new-hire audit flywheel | New people keep getting stuck |
 | [docs-information-architecture](skills/writing-docs/docs-information-architecture/SKILL.md) | Diátaxis quadrants, journey-priority filling, goal-based navigation, ruthless deletion | Users can't find anything in the docs |
 | [release-notes](skills/writing-docs/release-notes/SKILL.md) | 1–3 highlights framed as reader outcomes, action-required unmissable, the support check | Announcing a release to its audience |
 | [natural-prose-editing](skills/writing-docs/natural-prose-editing/SKILL.md) | Strip stock phrases, break triads, vary rhythm, concrete over vague — writing quality, never disguise | Text reads stiff, generic, "AI-sounding" |
@@ -181,11 +180,8 @@ cp -r skillz/skills/using-these-skills ~/.claude/skills/
 | [prd-writing](skills/product-pm/prd-writing/SKILL.md) | Evidence-backed problems, explicit non-goals, falsifiable success, living open questions | Speccing a feature multiple people will build |
 | [user-story-slicing](skills/product-pm/user-story-slicing/SKILL.md) | Vertical slices via the split catalog, INVEST weaponized, walking skeleton first | Breaking an epic into shippable pieces |
 | [prioritization-frameworks](skills/product-pm/prioritization-frameworks/SKILL.md) | RICE/ICE/Kano by decision type; scores structure argument, humans decide; force-ranked output | Ranking a contested backlog |
-| [roadmap-communication](skills/product-pm/roadmap-communication/SKILL.md) | Now/Next/Later with honest certainty gradients, problems over dates, tracked promise liabilities | Sharing the roadmap outward |
-| [stakeholder-update](skills/product-pm/stakeholder-update/SKILL.md) | Status-vs-goal first line, Progress/Risks/Asks on one screen, bad news at likely not certain | Recurring status to people outside the work |
 | [feature-scoping-cut](skills/product-pm/feature-scoping-cut/SKILL.md) | Protect the kernel, cut along standard axes never quality, disposition every cut | It won't fit the timeline |
 | [user-interview-synthesis](skills/product-pm/user-interview-synthesis/SKILL.md) | Said-vs-means layers, behavior over opinion, bottom-up themes, graded findings | Interview notes must become findings |
-| [competitive-analysis](skills/product-pm/competitive-analysis/SKILL.md) | Jobs-based framing, hands-on teardowns, pricing as strategy, compete/counter/concede/ignore calls | A competitor moved, or roadmap needs the landscape |
 
 ### Design & UX — Interfaces that respect users
 
@@ -206,25 +202,11 @@ cp -r skillz/skills/using-these-skills ~/.claude/skills/
 |---|---|---|
 | [literature-review](skills/research/literature-review/SKILL.md) | Ringed searches with negation, two-pass triage, synthesis matrices, claims-based writeups | Surveying what's known on a topic |
 | [technology-evaluation](skills/research/technology-evaluation/SKILL.md) | Criteria before demos, maintenance vitals, exit priced first, spikes at YOUR risks, adopt on a leash | Choosing a library, tool, or platform |
-| [survey-design](skills/research/survey-design/SKILL.md) | Analysis-backward instruments, unleading wording, honest sampling frames, think-aloud pilots | A questionnaire that feeds a real decision |
 | [source-credibility-check](skills/research/source-credibility-check/SKILL.md) | Chase claims to origin, incentive audits, independence-verified corroboration, archived trails | "Can I trust this claim?" |
 | [research-question-framing](skills/research/research-question-framing/SKILL.md) | Extract the decision, pick one question type, pin every noun, gate on answerability | "Look into X" arrives as a topic |
 | [experiment-design](skills/research/experiment-design/SKILL.md) | Mechanism hypotheses, honest comparisons, the confound gallery, pre-registered analysis | Proving X causes Y outside traffic splits |
 | [note-synthesis](skills/research/note-synthesis/SKILL.md) | Notes→claims→clusters→claim-shaped outlines; contradictions as cargo | Weeks of notes must become a document |
 | [citation-management](skills/research/citation-management/SKILL.md) | Capture at encounter, bind at writing, archive against rot, the pre-ship audit | Documents that will face scrutiny |
-
-### Finance & Ops — Money with receipts
-
-| Skill | What It Does | Use When |
-|---|---|---|
-| [budget-variance-analysis](skills/finance-ops/budget-variance-analysis/SKILL.md) | Materiality gates, nature triage (timing/volume/rate/plan-error), driver math, reforecast links | Explaining actual-vs-plan |
-| [unit-economics-model](skills/finance-ops/unit-economics-model/SKILL.md) | Contribution margin, fully-loaded CAC, cohort-built LTV, payback as co-headline, segments first | CAC/LTV questions with money on the line |
-| [invoice-expense-workflow](skills/finance-ops/invoice-expense-workflow/SKILL.md) | Risk-tiered approvals, separation of duties, out-of-band bank-change verification, audit trails | Designing spend processes |
-| [financial-model-review](skills/finance-ops/financial-model-review/SKILL.md) | Hardcode hunts, structural integrity, assumption audits, the verdict-flipping sensitivity | A spreadsheet is about to drive a decision |
-| [pricing-analysis](skills/finance-ops/pricing-analysis/SKILL.md) | Value ceilings over cost floors, behavioral WTP, metric-as-growth-contract, discount structure | Setting or restructuring prices |
-| [cash-flow-forecast](skills/finance-ops/cash-flow-forecast/SKILL.md) | 13-week direct forecasts, behavioral collections, downside-sized commitments, trigger ladders | Runway and will-we-make-payroll questions |
-| [vendor-evaluation](skills/finance-ops/vendor-evaluation/SKILL.md) | 3-year TCO, the contract terms that bite, leverage from timing and alternatives, day-120 prep | Selecting or renewing a vendor |
-| [kpi-reporting-pack](skills/finance-ops/kpi-reporting-pack/SKILL.md) | Decision-tested KPI pages, guardrail pairs, automated numbers, exception-based reviews | The leadership metrics ritual |
 
 ### Career & Productivity — The practitioner's own system
 
@@ -232,13 +214,23 @@ cp -r skillz/skills/using-these-skills ~/.claude/skills/
 |---|---|---|
 | [resume-tailoring](skills/career-productivity/resume-tailoring/SKILL.md) | Posting decomposition, honest evidence mapping, XYZ bullets, the 30-second cold read | Adapting a resume to a posting |
 | [interview-prep-technical](skills/career-productivity/interview-prep-technical/SKILL.md) | Gap maps from cold diagnostics, patterns over problem-count, story banks, early mocks | A loop is scheduled |
-| [salary-negotiation](skills/career-productivity/salary-negotiation/SKILL.md) | Three numbers first, full-package math, one consolidated ask, the level lever | An offer or raise conversation |
-| [weekly-review](skills/career-productivity/weekly-review/SKILL.md) | Sweep to zero, triage against reality, commitments with calendar time, the calibrating retro | Task systems nobody trusts |
-| [meeting-notes-actions](skills/career-productivity/meeting-notes-actions/SKILL.md) | Three payloads only, the owner-verb-date triple, the readback, the follow-through loop | Meetings that produce decisions |
-| [deep-work-scheduling](skills/career-productivity/deep-work-scheduling/SKILL.md) | Audit first, blocks at peak defended structurally, the open door that makes it sustainable | No time to focus |
-| [promotion-packet](skills/career-productivity/promotion-packet/SKILL.md) | Year-round evidence files, early gap analysis, impact framing, precise role calibration | Building the case for the next level |
 
-### Loop Engineering — The loops agents run in
+### Loop Engineering — Running agents, and the loops they run in
+
+**Running a coding agent.** In order of use: brief → plan → prove → review, with the other four for when work splits, stalls, pauses or repeats a mistake. [How to adopt them, and what to pair them with](docs/running-coding-agents.md).
+
+| Skill | What It Does | Use When |
+|---|---|---|
+| [agent-task-brief](skills/loop-engineering/agent-task-brief/SKILL.md) | One-page SPEC.md: at most five forking questions, explicit non-goals, a runnable check per requirement | The request is fuzzy and an agent is about to build it |
+| [plan-gate](skills/loop-engineering/plan-gate/SKILL.md) | One-sentence-diff test decides plan or no plan; riskiest assumption first, a check per step, a rollback commit | "Should we plan this first?" |
+| [evidence-before-done](skills/loop-engineering/evidence-before-done/SKILL.md) | Requirement → command → output receipt, plus a mandatory "Not verified" line | An agent is about to say it's done |
+| [fresh-context-review](skills/loop-engineering/fresh-context-review/SKILL.md) | A reviewer who sees the spec and the diff but not the story; findings reproduced, then triaged | Before merging agent-written code |
+| [parallel-agent-split](skills/loop-engineering/parallel-agent-split/SKILL.md) | Pairwise independence test, closed briefs, one worktree each, merged and checked one at a time | Considering more than one agent |
+| [stuck-session-recovery](skills/loop-engineering/stuck-session-recovery/SKILL.md) | Stop, save the evidence, return to green, reproduce small, find the cause, restart clean | Three failed fixes, or edits undoing each other |
+| [session-handoff](skills/loop-engineering/session-handoff/SKILL.md) | A one-screen PROGRESS.md with a single next action, proven by a cold-start test | Stopping now, continuing in another session |
+| [correction-to-rule](skills/loop-engineering/correction-to-rule/SKILL.md) | Puts repeated corrections at the strongest level that can enforce them, and prunes the instruction file | "I already told you" |
+
+**Building agent loops.**
 
 | Skill | What It Does | Use When |
 |---|---|---|
@@ -302,23 +294,22 @@ Key design choices:
 
 ```
 skillz/
-├── skills/                        # 117 skills (116 practitioner + 1 meta)
+├── skills/                        # 107 skills (106 practitioner + 1 meta)
 │   ├── using-these-skills/        #   Meta: router + non-negotiables
 │   ├── software-engineering/      #   9 skills
 │   ├── testing-qa/                #   9 skills
 │   ├── devops-cicd/               #   8 skills
-│   ├── sre-incident-response/     #   8 skills
+│   ├── sre-incident-response/     #   7 skills
 │   ├── security/                  #   8 skills
 │   ├── data-analytics/            #   9 skills
 │   ├── dsa-algorithms/            #   8 skills
-│   ├── writing-docs/              #   9 skills
-│   ├── product-pm/                #   8 skills
+│   ├── writing-docs/              #   8 skills
+│   ├── product-pm/                #   5 skills
 │   ├── design-ux/                 #   8 skills
-│   ├── research/                  #   8 skills
-│   ├── finance-ops/               #   8 skills
-│   ├── career-productivity/       #   7 skills
-│   └── loop-engineering/          #   10 skills — the distinctive category
-├── docs/                          # Per-tool install guides + comparison.md
+│   ├── research/                  #   7 skills
+│   ├── career-productivity/       #   2 skills
+│   └── loop-engineering/          #   18 skills — the distinctive category
+├── docs/                          # Install guides, running-coding-agents.md, comparison.md
 ├── AGENTS.md                      # Instructions for agents working ON this repo
 ├── CONTRIBUTING.md                # The anatomy spec + pre-flight checklist
 ├── GOVERNANCE.md / SECURITY.md / ROADMAP.md

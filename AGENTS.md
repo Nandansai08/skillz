@@ -4,14 +4,14 @@ This repo is a library of agent skills. If you're an agent making changes here, 
 
 ## What this repo is
 
-117+ skills under `skills/<category>/<skill-name>/SKILL.md`, each a workflow document following a strict anatomy (see [CONTRIBUTING.md](CONTRIBUTING.md)). The content IS the product — there is no application code, no build step. Markdown quality, anatomy compliance, and cross-link integrity are the whole game.
+107 skills under `skills/<category>/<skill-name>/SKILL.md`, each a workflow document following a strict anatomy (see [CONTRIBUTING.md](CONTRIBUTING.md)). The content IS the product — there is no application code, no build step. Markdown quality, anatomy compliance, and cross-link integrity are the whole game.
 
 ## Repo structure
 
 ```
 skills/<category>/<skill-name>/SKILL.md    # the product
 skills/using-these-skills/SKILL.md         # the router meta-skill (top-level, no category)
-docs/                                      # install guides per tool + comparison.md
+docs/                                      # install guides per tool, running-coding-agents.md, comparison.md
 .github/                                   # issue/PR templates
 CONTRIBUTING.md                            # the anatomy spec — read before touching any SKILL.md
 ```

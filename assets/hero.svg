@@ -10,7 +10,7 @@
   <rect width="1200" height="400" fill="#ffffff"/>
 
   <text x="60" y="185" class="word" font-size="150" letter-spacing="-4">Skillz</text>
-  <text x="1140" y="185" text-anchor="end" class="sub" font-size="30">117 skills · 14 disciplines</text>
+  <text x="1140" y="185" text-anchor="end" class="sub" font-size="30">107 skills · 13 disciplines</text>
   <text x="60" y="248" class="sub" font-size="30">Production-grade workflows for AI agents — process over prose.</text>
 
   <!-- pill row -->
