@@ -82,5 +82,4 @@ B2B product, quarterly release: changelog has 23 entries. Audience split produce
 
 - `changelog-writing` — the factual record this document curates from.
 - `release-versioning` — the release process both documents ride.
-- `stakeholder-update` — the internal sibling with the same lead-with-what-matters discipline.
 - `natural-prose-editing` — de-flattening the prose before it ships.

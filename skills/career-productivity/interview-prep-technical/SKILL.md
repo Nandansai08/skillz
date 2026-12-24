@@ -7,7 +7,7 @@ description: >
   interview", "interview prep plan", "system design interview coming up",
   "behavioral questions prep", "I have an onsite in 3 weeks". NOT for
   the resume that got the interview (see resume-tailoring) or the offer
-  after (see salary-negotiation).
+  after.
 ---
 
 # Interview Prep (Technical)
@@ -22,7 +22,7 @@ Prep allocated by gap map beats prep allocated by comfort: the timed cold diagno
 - Prep is happening but shapeless — 200 random problems, no story bank, no mocks.
 
 **When NOT to use:**
-- The resume — `resume-tailoring`. The offer — `salary-negotiation`.
+- The resume — `resume-tailoring`. The offer — out of scope here.
 
 ## Prerequisites
 
@@ -36,11 +36,11 @@ Prep allocated by gap map beats prep allocated by comfort: the timed cold diagno
 
 3. **System design: a repeatable frame plus real-system depth:** drill one skeleton until automatic — requirements+scale first (the numbers change everything), API + data model, high-level shape, deep-dive where steered, trade-offs stated proactively — fed by real engineering (`capacity-planning` estimation habits, `api-design-rest`, postmortem-reading for how systems actually fail). The differentiator interviewers report: candidates who state trade-offs unprompted versus those who recite architectures.
 
-4. **Build the STAR story bank — 8–12 stories, indexed to question families:** Situation/Task in 2 sentences, Action as YOUR decisions (the "we" that hides you is the genre's classic failure — interviewers grade your role), Result with numbers, plus a reflection line (senior signals live there). Index against the families (conflict, failure, leadership, ambiguity, deadline) — good stories serve 3+ families with different emphasis. Source from the `promotion-packet`-style evidence review — the material exists, unmined.
+4. **Build the STAR story bank — 8–12 stories, indexed to question families:** Situation/Task in 2 sentences, Action as YOUR decisions (the "we" that hides you is the genre's classic failure — interviewers grade your role), Result with numbers, plus a reflection line (senior signals live there). Index against the families (conflict, failure, leadership, ambiguity, deadline) — good stories serve 3+ families with different emphasis. Source from a review of your past year's shipped work — the material exists, unmined.
 
 5. **Mock under real conditions, early enough to act on findings:** 2–3 mocks per weak round, harshest available reviewer, recorded where possible — the recording finds the verbal tics, the silence-instead-of-narrating, the solution rushed before requirements. First mock at ~30% through prep, not the final week: mocks are the diagnostic that redirects prep, wasted as a graduation ceremony.
 
-6. **Schedule with spacing and a taper:** consistent daily blocks beat weekend binges (`deep-work-scheduling` supplies them); interleave categories within weeks; the final week TAPERS — pattern-list review, story bank, logistics, sleep. Cramming new material into the last 48 hours buys anxiety, not capability.
+6. **Schedule with spacing and a taper:** consistent daily blocks beat weekend binges (protect them on the calendar); interleave categories within weeks; the final week TAPERS — pattern-list review, story bank, logistics, sleep. Cramming new material into the last 48 hours buys anxiety, not capability.
 
 7. **Run the loop as data collection, then retro:** during — requirements questions before solving, thinking narrated, hints taken gracefully (interviewers grade collaboration; fighting a hint fails candidates who'd have passed); after each round — 10 minutes of notes while fresh; after the loop — the retro against the gap map, feeding the next loop's step 1. The notes compound.
 
@@ -80,6 +80,4 @@ Candidate: senior backend engineer, 4 weeks to a loop (2 coding, 1 system design
 ## Related skills
 
 - `resume-tailoring` — upstream; the claims this prep must defend.
-- `salary-negotiation` — downstream; the offer this prep produces.
 - `two-pointer-sliding-window` / `graph-traversal-patterns` / `dynamic-programming-derivation` / `binary-search-variants` / `heap-and-priority-patterns` — the coding curriculum.
-- `deep-work-scheduling` — the practice blocks' construction.

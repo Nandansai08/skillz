@@ -87,4 +87,3 @@ Need: workflow orchestration to replace cron-sprawl (40 jobs, growing dependenci
 - `architecture-decision-record` — the decision's written form.
 - `dependency-vulnerability-audit` — the security half of the vitals.
 - `prioritization-frameworks` — the scoring discipline shared.
-- `vendor-evaluation` — the commercial layer for paid tools.

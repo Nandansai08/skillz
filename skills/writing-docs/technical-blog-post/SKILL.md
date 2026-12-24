@@ -83,5 +83,4 @@ Raw material: a two-week incident investigation ending in "the cache was the bot
 
 - `natural-prose-editing` — the sentence-level pass after structure settles.
 - `blameless-postmortem` — incident writeups this genre often grows from.
-- `stakeholder-update` — the internal, compressed sibling.
 - `readme-authoring` — the same show-the-output discipline, different door.

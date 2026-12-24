@@ -83,4 +83,3 @@ Decision: event bus for order events — Kafka vs SQS+SNS vs Postgres outbox. AD
 - `technology-evaluation` — the evaluation work that feeds the options section.
 - `api-design-rest` — a source of decisions that commonly deserve ADRs.
 - `code-comments-that-last` — the micro-scale version of "record why, not what."
-- `stakeholder-update` — communicating the decision outward once recorded.

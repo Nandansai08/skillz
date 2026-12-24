@@ -46,7 +46,7 @@ Scope cutting protects the kernel — the smallest thing delivering the core out
 
 5. **Re-estimate the reduced scope with the builders, and bank margin:** cuts that "should" halve the estimate often don't (the kernel contained the hard part — which is information: the deadline conversation changes if cutting 60% of scope saves 20% of time). Target ~80% of the slot; a cut that exactly fills the timeline has pre-spent the buffer reality always invoices.
 
-6. **Communicate the cut as a decision, not an apology:** stakeholders hear WHAT ships, for whom, when; deferred with triggers; dropped with reasons (`stakeholder-update` carries it). The sales-facing version needs explicit don't-promise-the-deferred markings — a cut communicated vaguely gets un-cut by promise.
+6. **Communicate the cut as a decision, not an apology:** stakeholders hear WHAT ships, for whom, when; deferred with triggers; dropped with reasons. The sales-facing version needs explicit don't-promise-the-deferred markings — a cut communicated vaguely gets un-cut by promise.
 
 7. **After ship, judge the cuts with the metric:** did the kernel deliver? Which deferred triggers actually fired? (Usually fewer than half — the quiet vindication of cutting.) Which cut generated real pain? (Restore with evidence, ahead of the speculative rest.) This loop is what makes the NEXT scoping conversation fast and trusted.
 
@@ -87,5 +87,4 @@ Feature: payout reconciliation (from the `prd-writing` example), specced at 9 we
 
 - `prd-writing` — the kernel's source of truth.
 - `user-story-slicing` — sequencing what survives the cut.
-- `roadmap-communication` — carrying the deferral news outward.
 - `prioritization-frameworks` — where the deferred list re-competes.

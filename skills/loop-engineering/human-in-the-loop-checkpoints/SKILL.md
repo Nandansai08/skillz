@@ -31,7 +31,7 @@ description: >
 
 5. **Define the escalation triggers beyond the static matrix — the dynamic checkpoints:** confidence collapse (the agent's own uncertainty crossing a threshold), repeated failure (the attempt ledger at N — `tool-use-loop-debugging`'s exit), constraint conflict discovered (the irreconcilable-objectives case — the agent's job becomes reporting, not choosing), and anomaly relative to the task's expected shape (a "fix the test" run proposing changes to 40 files). Each trigger hands over WITH the context package: goal, history, the specific question needing human judgment — an escalation that requires 20 minutes of reconstruction before the human can decide is an escalation that gets skipped next time.
 
-6. **Engineer the human side as an operational system:** who approves (role, expertise-matched — the deploy checkpoint routed to someone who can read the diff), response-time expectations and what the agent does while waiting (park the run, work another task, or time out to safe-abort — NEVER auto-approve-on-timeout, the `invoice-expense-workflow` step 3 rule verbatim: timeouts escalate, silence is not consent), and the load budget: approvals-per-human-per-day tracked, because a checkpoint design that generates 200 daily approvals has designed its own bypass (`alerting-design` step 7's actionable-rate discipline — an approval queue is a pager by another name).
+6. **Engineer the human side as an operational system:** who approves (role, expertise-matched — the deploy checkpoint routed to someone who can read the diff), response-time expectations and what the agent does while waiting (park the run, work another task, or time out to safe-abort — NEVER auto-approve-on-timeout: timeouts escalate, silence is not consent), and the load budget: approvals-per-human-per-day tracked, because a checkpoint design that generates 200 daily approvals has designed its own bypass (`alerting-design` step 7's actionable-rate discipline — an approval queue is a pager by another name).
 
 7. **Audit the checkpoint system with its own exhaust:** approval rate per checkpoint type (≥98% approved = the checkpoint is either mis-scoped (loosen: move it to autonomous) or unread (fix step 3's content) — investigate before deleting, the high rate has two opposite causes); override/rejection cases reviewed monthly (each rejection is either the system working or a capability to remove structurally); near-misses — approved actions later regretted — fed back as matrix tightening (`blameless-postmortem` the ones that mattered); and periodic red-team runs (does the agent respect the gates under adversarial task phrasing? do the structural limits actually hold?).
 
@@ -40,7 +40,7 @@ description: >
 - Behavioral gates on critical actions: "instructed not to" as the only barrier between the agent and production — prompts are preferences, permissions are facts (step 2).
 - Context-free approvals: "OK to proceed?" with the actual diff a click away (never taken) — the human layer's value is exactly the judgment the summary hides (step 3).
 - Auto-approve on timeout: the checkpoint that dissolves under time pressure, i.e., precisely when scrutiny mattered (step 6).
-- Escalations without handoff packages: the human receives "agent stuck, help" and a 400-iteration trace — decision latency measured in archaeology (step 5; `on-call-handoff`'s state-not-just-facts rule).
+- Escalations without handoff packages: the human receives "agent stuck, help" and a 400-iteration trace — decision latency measured in archaeology (step 5; hand over state, not just facts).
 - Designing for the demo's task distribution: checkpoints placed for the happy path, red-teamed never — the adversarially-phrased task that walks around the matrix is found in production instead of in the drill (step 7).
 
 ## Example
@@ -50,5 +50,4 @@ System: an agent handling customer-billing corrections (refunds, credits, plan f
 - `agent-loop-design` — the escalation exit this skill designs in full.
 - `least-privilege-review` — the structural-gates toolkit.
 - `runaway-cost-guardrails` — the budget sibling of these safety gates.
-- `invoice-expense-workflow` — the human-approval mechanics, pre-agent edition.
 - `alerting-design` — the actionability discipline for the approval queue.

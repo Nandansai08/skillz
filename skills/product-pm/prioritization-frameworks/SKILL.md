@@ -84,6 +84,5 @@ Quarter planning, 31 candidates, goal: reduce SMB churn. Compliance item (tax-fo
 ## Related skills
 
 - `metric-definition` — the Impact scale's foundation.
-- `roadmap-communication` — publishing the output without promising dates.
 - `feature-scoping-cut` — shrinking the winner to fit its slot.
 - `capacity-planning` — the engineering-capacity reality behind the fund line.

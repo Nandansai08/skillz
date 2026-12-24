@@ -81,6 +81,5 @@ Candidate: backend engineer, 6 years, applying to a platform-engineering posting
 ## Related skills
 
 - `interview-prep-technical` — what the resume's claims must survive.
-- `promotion-packet` — the internal sibling: same evidence-and-impact discipline.
 - `natural-prose-editing` — de-flattening the summary and cover letter.
 - `metric-definition` — the honesty standard for every number claimed.

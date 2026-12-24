@@ -86,5 +86,4 @@ Developer-platform docs: 210 pages grown over five years, support running ~25 do
 
 - `api-documentation` — the reference quadrant's deep practice.
 - `readme-authoring` — the front door that routes into this architecture.
-- `onboarding-doc-design` — the same audience-journey thinking, internal edition.
 - `architecture-decision-record` — raw material for the explanation quadrant.

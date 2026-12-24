@@ -6,7 +6,7 @@ description: >
   the time available. Triggers: "research X for me", "we should look
   into", "what should the research question be", "this investigation is
   sprawling", "scope this research". NOT the research itself — this
-  produces the question that literature-review, survey-design, or
+  produces the question that literature-review or
   experiment-design then answer.
 ---
 
@@ -32,7 +32,7 @@ Ten minutes of framing saves days of research: extract the decision hiding behin
 
 1. **Extract the decision hiding behind the topic:** ask "what will you DO differently depending on what this finds?" until it lands on a choice, budget, design, or bet. Research with no downstream decision is legitimate exactly once labeled as timeboxed exploration — the failure mode is decision-research funded as exploration and exploration expected to yield decisions.
 
-2. **Decompose the topic into the question types it's hiding, and pick ONE:** descriptive ("what's the current state"), comparative ("does A outperform B"), causal ("does X produce Y"), predictive ("will Z hold at scale"), design ("how might we") — each demands different methods (`experiment-design` for causal, `survey-design` for prevalence, `literature-review` for state-of-knowledge). A vague topic is usually 4–5 questions of different types tangled; naming them separately is most of the untangling, and the step-1 decision selects which leads.
+2. **Decompose the topic into the question types it's hiding, and pick ONE:** descriptive ("what's the current state"), comparative ("does A outperform B"), causal ("does X produce Y"), predictive ("will Z hold at scale"), design ("how might we") — each demands different methods (`experiment-design` for causal, `literature-review` for state-of-knowledge). A vague topic is usually 4–5 questions of different types tangled; naming them separately is most of the untangling, and the step-1 decision selects which leads.
 
 3. **Sharpen the chosen question until every noun is pinned:** population/context ("for teams like ours" → "for 20–50-eng teams on a monorepo"), outcome variable and its measure (`metric-definition` discipline), comparison baseline, timeframe/conditions. The pin-test: could two people research this independently and recognizably answer the SAME question?
 
@@ -79,7 +79,7 @@ Request from the VP: "look into whether we should be worried about our on-call l
 
 ## Related skills
 
-- `literature-review` / `survey-design` / `experiment-design` — the methods the framed question dispatches to.
+- `literature-review` / `experiment-design` — the methods the framed question dispatches to.
 - `metric-definition` — pinning the outcome variables.
 - `prd-writing` — the same problem-before-solution discipline, product-side.
 - `note-synthesis` — keeping the investigation's findings claim-shaped.

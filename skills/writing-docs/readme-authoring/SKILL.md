@@ -86,5 +86,4 @@ Internal tool, 40 stars, weekly "can't get it running" messages. Audit: first sc
 
 - `docs-information-architecture` — when the project outgrows the single file.
 - `api-documentation` — the reference layer the README links to.
-- `onboarding-doc-design` — the internal-team sibling of this skill.
 - `changelog-writing` — the README's "what changed" companion.

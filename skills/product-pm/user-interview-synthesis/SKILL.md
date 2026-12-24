@@ -23,7 +23,7 @@ Synthesis lives or dies on one discipline: what was SAID (observations, verbatim
 - Auditing a research readout that smells like confirmation.
 
 **When NOT to use:**
-- Designing the instrument — upstream; `survey-design` for the quantified sibling.
+- Designing the interview guide or a survey — upstream of this skill.
 
 ## Prerequisites
 
@@ -39,7 +39,7 @@ Synthesis lives or dies on one discipline: what was SAID (observations, verbatim
 
 4. **Hunt your own confirmation bias as a step, not a mood:** actively list observations that contradict the team's going hypothesis (there are always some) and give them their own section; check whether the quote you keep repeating is representative or just quotable. If the synthesis confirms everything the team already believed, either the intuition is superb or the synthesis is a mirror — say which, with evidence.
 
-5. **Write findings as evidence-graded claims:** claim + strength + trail. "Manual fee reconciliation is a weekly time sink for ops users (STRONG: behavior observed in 6/8, incl. two self-built workarounds)" vs "Users may want API access (WEAK: unprompted mention by 2/8, speculative)." The n/N-with-tier notation does honest work: 8 interviews establish "this pain exists and runs deep" — never "34% of the market" (`survey-design` is where quantification lives).
+5. **Write findings as evidence-graded claims:** claim + strength + trail. "Manual fee reconciliation is a weekly time sink for ops users (STRONG: behavior observed in 6/8, incl. two self-built workarounds)" vs "Users may want API access (WEAK: unprompted mention by 2/8, speculative)." The n/N-with-tier notation does honest work: 8 interviews establish "this pain exists and runs deep" — never "34% of the market" (quantifying takes a survey with a real sampling frame).
 
 6. **Bridge each finding to a decision or a question — the So-What column:** finding → implication → action or follow-up ("STRONG reconciliation pain → validates the PRD's problem statement → proceed; WEAK API interest → survey question, don't build"). Findings without implications are trivia; the readout feeds `prd-writing` step 1 and `prioritization-frameworks`' Confidence tiers.
 
@@ -80,7 +80,6 @@ Research question: "why do trials stall before the aha moment?" — 9 interviews
 
 ## Related skills
 
-- `survey-design` — quantifying what interviews surfaced.
 - `prd-writing` — the evidence pipeline's destination.
 - `prioritization-frameworks` — Confidence tiers fed by graded findings.
 - `note-synthesis` — the same claims-from-sources discipline, solo-scale.
