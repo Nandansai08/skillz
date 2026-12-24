@@ -86,6 +86,7 @@ Review posted with the unbounded query first; style nit last, marked non-blockin
 
 ## Related skills
 
+- `fresh-context-review` — sets up an independent reviewer for agent-written code; that reviewer follows this checklist.
 - `secure-code-review` — deep version of step 3 with per-language grep patterns.
 - `regression-test-from-bug` — what to demand in step 5 when the PR is a bug fix.
 - `refactor-safely` — when review reveals the change needs restructuring first.

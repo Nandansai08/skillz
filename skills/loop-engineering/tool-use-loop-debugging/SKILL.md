@@ -5,7 +5,8 @@ description: >
   call repeated, thrashing between two states, silent stalls — and you need
   the diagnostic method. Triggers: "agent is stuck in a loop", "keeps
   calling the same tool", "agent thrashing", "burned tokens doing nothing",
-  "agent repeats the same fix", "loop never terminates".
+  "agent repeats the same fix", "loop never terminates". NOT for rescuing
+  the coding session you are in right now (see stuck-session-recovery).
 ---
 
 # Tool-Use Loop Debugging
@@ -60,3 +61,4 @@ Incident: coding agent burned 40k tokens re-attempting the same dependency fix �
 - `runaway-cost-guardrails` — the backstop this incident stress-tested.
 - `eval-loop-for-agents` — where the fixed case gets pinned.
 - `retry-and-backoff-strategy` — legitimate retries vs perseveration: the boundary.
+- `stuck-session-recovery` — the same pathologies in your own live session: stop, save state, restart from a failing test.
